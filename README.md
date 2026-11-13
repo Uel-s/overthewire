@@ -327,6 +327,16 @@ du -h . | sort -h       # Sort by size
 Tape ARchive - used for combining multiple files.
 
 ```bash
+-c Create Creates a new archive
+-t List Displays the contents of an archive
+-x Extract Extracts files from an archive
+-f File Specifies the archive filename
+-z Gzip Compresses or decompresses using gzip
+-v Verbose Displays files being processed
+```
+
+
+```bash
 tar -cf archive.tar file1.txt file2.txt  # Creates an archive containing file1.txt and file2.txt
 tar -tf archive.tar                 # List contents within archive.tar
 tar -xf archive.tar                 # Extract files from archive.tar
