@@ -2342,6 +2342,7 @@ git switch main
 # The branch receiving the feature MUST be the current branch.
 
 git fetch origin
+#	Downloads remote updates without integrating them
 
 git pull --rebase 
 # Make sure local main has the latest changes from GitHub.
