@@ -18,3 +18,4 @@ Search for documents that mention a target's name, restricted to common file typ
 - [inteltechniques.com/tools/Instagram.html](https://inteltechniques.com/tools/Instagram.html) - Instagram OSINT tool
 - [epieos.com](https://epieos.com/) - Lookup by phone numbers and emails
 - [whatsmyname.io](https://whatsmyname.io/) - Username search across sites
+- [UserSearch](https://usersearch.com/) - Username, email and phone research across public and premium sources in one platform. Some username searches need no account; full access requires an account and premium data is paid.
